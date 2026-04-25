@@ -1,0 +1,17 @@
+[
+  {
+    "id": "77351601-9aa8-43c3-a528-10f8bcb1c5a8",
+    "title": "Login bug",
+    "description": "User cannot login",
+    "status": "OPEN",
+    "createdAt": "2026-04-25T10:44:59.838Z"
+  },
+  {
+    "id": "7aac997f-b697-47c2-b793-45c07f8dce6d",
+    "title": "Login bug",
+    "description": "User cannot login",
+    "status": "CLOSED",
+    "createdAt": "2026-04-25T11:08:20.307Z",
+    "updatedAt": "2026-04-25T11:14:32.461Z"
+  }
+]
